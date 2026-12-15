@@ -34,8 +34,8 @@ final class Shortcuts: UIResponder, UIApplicationDelegate {
     }
 
     enum Quick {
-        static let privateTab = "com.officecommun.search.private"
-        static let newTab = "com.officecommun.search.new"
+        static let privateTab = "com.baiehclaca.search.private"
+        static let newTab = "com.baiehclaca.search.new"
     }
 
     @MainActor private static var pendingQuick: String?

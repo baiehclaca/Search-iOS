@@ -11,7 +11,7 @@ import Combine
 enum Handoff {
     /// The kind of activity both Searches offer and take up. With no Search
     /// on the other side, the address opens in that device's own browser.
-    static let browsing = "com.officecommun.search.browsing"
+    static let browsing = "com.baiehclaca.search.browsing"
 
     /// What can be offered: an ordinary web page, nothing private.
     static func offers(_ url: URL?, private: Bool) -> URL? {

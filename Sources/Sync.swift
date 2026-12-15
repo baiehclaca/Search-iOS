@@ -72,7 +72,7 @@ struct SharedSettings: Codable, Equatable {
 final class Sync: NSObject, ObservableObject {
     static let shared = Sync()
 
-    static let containerID = "iCloud.com.officecommun.search"
+    static let containerID = "iCloud.com.baiehclaca.search"
     static let zoneID = CKRecordZone.ID(zoneName: "Search", ownerName: CKCurrentUserDefaultName)
     /// The Mac's first space, whose pins are the ones there were before spaces.
     static let firstSpace = UUID(uuidString: "00000000-0000-0000-0000-000000000001")!

@@ -23,7 +23,7 @@
 	</array>
 	<key>NSUserActivityTypes</key>
 	<array>
-		<string>com.officecommun.search.browsing</string>
+		<string>com.baiehclaca.search.browsing</string>
 	</array>
 	<key>NSCameraUsageDescription</key>
 	<string>A site you open asks for the camera, for a video call or a photo. Search asks you first, every time unless you choose otherwise in This site.</string>
